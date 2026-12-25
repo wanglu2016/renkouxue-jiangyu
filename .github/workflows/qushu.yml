@@ -1,0 +1,18 @@
+name: 取数
+on:
+  workflow_dispatch:
+  push:
+    paths: ['tools/qushu/**', '.github/workflows/qushu.yml']
+permissions: { contents: write }
+concurrency: { group: qushu, cancel-in-progress: true }
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/qushu/qu.py
+      - name: 存到 raw 分支
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout --orphan raw; git rm -rfq --cached .; git add -f out; git commit -qm raw; git push -f origin raw
