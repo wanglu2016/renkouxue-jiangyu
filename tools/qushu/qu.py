@@ -28,9 +28,6 @@ for path, nm in [('BE0101A/BefolkningR1860N', 'se-pop'), ('BE0101I/DodaFodelsear
     print(nm, [(v['code'], len(v['values'])) for v in meta['variables']], n)
     if n < 145000: get(S + path, nm + '.csv', {'query': q, 'response': {'format': 'csv'}})
 get(S + 'BE0101A', 'se-list-A.json'); get(S + 'BE0101I', 'se-list-I.json')
-for base in ['https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/', 'http://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/']:
-    ok = False
-    for f in ['indexch.htm', 'left.htm', 'leftch.htm', 'lefte.htm', 'html/left.htm']:
-        b = get(base + f, 'nbs-' + f.replace('/', '_'), tries=1, timeout=40); ok = ok or bool(b)
-    if ok: break
+N = 'https://www.stats.gov.cn/sj/pcsj/rkpc/7rp/zk/html/'
+for t in ['A0703', 'A0101', 'A0301', 'A0110', 'B0604', 'B0707']: get(N + t + '.jpg', 'nbs-' + t + '.jpg')
 open('out/log.txt', 'w').write('\n'.join(log))
