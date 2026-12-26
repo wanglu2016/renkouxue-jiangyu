@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>去来 · 人口学疆域图</title><meta name="description" content="三亿移民，一个小人是十万人，按一下就让所有人回家。还有中国的一亿两千五百万跨省的人，过年回家，年后返工。">
+<meta property="og:title" content="去来 · 人口学疆域图"><meta property="og:image" content="https://wanglu2016.github.io/renkouxue-jiangyu/assets/preview-qulai.jpg">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/site.css">
+<style>body.app{grid-template-rows:58px minmax(0,1fr) 128px}.time{align-items:stretch;padding:8px 14px 6px}.time .play{align-self:center}.track{height:auto;cursor:pointer}
+.home{position:absolute;left:50%;bottom:58px;transform:translateX(-50%);font:400 25px/1 var(--man);-webkit-text-stroke:.4px #fff;color:#fff;background:var(--red);padding:14px 30px 15px;border-radius:4px;box-shadow:0 3px 0 #a92c18,0 8px 20px rgba(30,37,64,.25)}.home:hover{background:#cf3721}.home:active{transform:translate(-50%,2px);box-shadow:0 1px 0 #a92c18}
+@media(max-width:860px){.track{height:92px}.home{font-size:20px;padding:11px 20px;bottom:64px}.time{padding:5px 8px}}</style></head>
+<body class="app">
+<main><canvas class="lay" id="di"></canvas><canvas class="lay" id="ren"></canvas><canvas class="lay hit" id="zi" aria-label="移民地图"></canvas>
+<div class="when"><b id="yy"></b><p id="yp"></p></div>
+<div class="ctl"><div class="seg" id="wh"><button data-v="w" aria-pressed="true">全世界</button><button data-v="c" aria-pressed="false">中国各省</button></div><div class="seg" id="dir"><span>点中的地方</span><button data-v="o" aria-pressed="true">出去的人</button><button data-v="i" aria-pressed="false">进来的人</button></div><div class="seg" id="zoom"><button data-z="1.5" aria-label="放大">＋</button><button data-z=".667" aria-label="缩小">−</button><button data-z="0">全图</button></div></div>
+<button class="home" id="home">让所有人回家</button><div class="legend" id="legend"></div></main>
+<aside><div class="find"><input id="q" placeholder="找一个地方，如 墨西哥、阿联酋" autocomplete="off" aria-label="找地方"><div class="sug" id="sug" hidden></div></div><div class="body" id="body"></div></aside>
+<div class="time"><button class="play" id="play" aria-label="播放"></button><div class="track" id="track"><canvas></canvas></div></div>
+<script src="assets/ren.js"></script><script src="assets/site.js"></script><script src="assets/d-qushi.js"></script><script src="assets/d-quzhong.js"></script><script src="assets/qulai.js"></script>
+</body></html>

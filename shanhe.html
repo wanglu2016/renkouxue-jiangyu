@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>山河 · 人口学疆域图</title><meta name="description" content="一个国家每一年、每一岁有多少人，堆成一座山。灾荒是沟，婴儿潮是岭，每一代人沿着斜线走完一生。">
+<meta property="og:title" content="山河 · 人口学疆域图"><meta property="og:image" content="https://wanglu2016.github.io/renkouxue-jiangyu/assets/preview-shanhe.jpg">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/site.css">
+<style>body.app{grid-template-rows:58px minmax(0,1fr) 138px}.time{align-items:stretch;padding:8px 16px 6px}.track{height:auto;cursor:crosshair}.when b{font-size:52px}
+.see{list-style:none;margin:0;padding:0}.see li{border-top:1px solid #e1e2de}.see button{width:100%;padding:8px 0;display:block}.see button:hover{background:#fdeccb}.see b{font:400 20px/1.3 var(--man);-webkit-text-stroke:.3px;display:block}.see span{font-size:14px;line-height:1.65;color:#3c4358;display:block}.see li.now{border-left:5px solid var(--red);padding-left:10px;background:#fff}
+@media(max-width:860px){.track{height:104px}.when b{font-size:32px}}</style></head>
+<body class="app">
+<main><canvas class="lay" id="gl"></canvas><canvas class="lay hit" id="zi" aria-label="人口地形"></canvas>
+<div class="when"><b id="yy"></b><p id="yp"></p></div>
+<div class="ctl"><div class="seg" id="lay"><span>颜色</span><button data-v="0" aria-pressed="true">人数</button><button data-v="1" aria-pressed="false">男多女多</button><button data-v="2" aria-pressed="false">死亡</button><button data-v="3" aria-pressed="false">生育</button></div><div class="seg" id="sx"><button data-v="b" aria-pressed="true">都算</button><button data-v="m" aria-pressed="false">男</button><button data-v="f" aria-pressed="false">女</button></div><div class="seg" id="vw"><button data-z="1.35" aria-label="放大">＋</button><button data-z=".74" aria-label="缩小">−</button><button data-z="t">正上方看</button><button data-z="0">回正</button></div></div>
+<div class="legend" id="legend"></div></main>
+<aside><div class="find"><input id="q" placeholder="换一座山，如 日本、罗马尼亚" autocomplete="off" aria-label="换国家"><div class="sug" id="sug" hidden></div></div><div class="body" id="body"></div></aside>
+<div class="time"><div class="track" id="track"><canvas></canvas></div></div>
+<script src="assets/ren.js"></script><script src="assets/site.js"></script><script src="assets/suan.js"></script><script src="assets/d-guo.js"></script><script src="assets/d-shanhe.js"></script><script src="assets/shanhe.js"></script>
+</body></html>

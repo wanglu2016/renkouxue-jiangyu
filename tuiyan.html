@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>推演 · 人口学疆域图</title><meta name="description" content="自己定生育率、寿命和移民，在浏览器里把任何一个国家推到 2200 年。算法拿联合国的结果核对过。">
+<meta property="og:title" content="推演 · 人口学疆域图"><meta property="og:image" content="https://wanglu2016.github.io/renkouxue-jiangyu/assets/preview-tuiyan.jpg">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/site.css">
+<style>body.app{grid-template-rows:58px minmax(0,1fr) 176px}.time{align-items:stretch;padding:8px 14px 6px}.time .play{align-self:center}.track{height:auto}
+.ro{display:grid;grid-template-columns:1fr auto;gap:0 10px;margin:9px 0 0;font-size:14px}.ro b{font:400 21px/1.2 var(--man);-webkit-text-stroke:.3px}.ro input{grid-column:1/3}.pre{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}.pre button{padding:4px 10px;background:#fff;box-shadow:inset 0 0 0 1px #aab0bd;border-radius:3px;font-size:13.5px}.pre button:hover{background:#fdeccb}.pre button[aria-pressed=true]{background:var(--red);color:#fff;box-shadow:none}
+@media(max-width:860px){.track{height:118px}.time{padding:5px 8px}}</style></head>
+<body class="app">
+<main><canvas class="lay" id="ren"></canvas><canvas class="lay hit" id="zi" aria-label="人口金字塔"></canvas>
+<div class="when"><b id="yy"></b><p id="yp"></p></div><div class="legend" id="legend"></div></main>
+<aside><div class="find"><input id="q" placeholder="换一个国家，如 日本、尼日利亚" autocomplete="off" aria-label="换国家"><div class="sug" id="sug" hidden></div></div><div class="body" id="body"></div></aside>
+<div class="time"><button class="play" id="play" aria-label="播放"></button><div class="track" id="track"><canvas></canvas></div></div>
+<script src="assets/ren.js"></script><script src="assets/site.js"></script><script src="assets/suan.js"></script><script src="assets/d-guo.js"></script><script src="assets/d-qujian.js"></script><script src="assets/tuiyan.js"></script>
+</body></html>

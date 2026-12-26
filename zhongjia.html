@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>众家 · 人口学疆域图</title><meta name="description" content="五百零三个研究人口的想法，也当成一群人来数：生在哪年，活到几岁，有几个后代。从苏美尔以前的埃及数到 2025 年。">
+<meta property="og:title" content="众家 · 人口学疆域图"><meta property="og:image" content="https://wanglu2016.github.io/renkouxue-jiangyu/assets/preview-zhongjia.jpg">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/site.css">
+<style>.meta{color:var(--ink2);font-size:14px;margin:0 0 10px!important}.rel button{color:var(--blu);text-decoration:underline;text-underline-offset:3px}.rel{font-size:14.5px;line-height:1.85}.steps{counter-reset:s;list-style:none;margin:10px 0 0;padding:0}.steps li{border-top:1px solid #e1e2de}.steps button{display:block;width:100%;padding:7px 0 7px 38px;position:relative}.steps button::before{counter-increment:s;content:counter(s);position:absolute;left:4px;top:7px;font:400 20px/1.2 var(--man);color:var(--red)}.steps button:hover{background:#fdeccb}.steps li.now{background:#fff}.steps span{display:block;font-size:14px;line-height:1.7;color:#3c4358}</style></head>
+<body class="app">
+<main><canvas class="lay" id="di"></canvas><canvas class="lay" id="ren"></canvas><canvas class="lay hit" id="zi" aria-label="研究人口的想法站成一群"></canvas>
+<div class="when"><b id="yy"></b><p id="yp"></p></div>
+<div class="ctl"><div class="seg" id="mode"><span>站成</span><button data-v="di" aria-pressed="true">地盘</button><button data-v="ta" aria-pressed="false">金字塔</button></div><div class="seg" id="tint"><span>颜色</span><button data-v="g" aria-pressed="true">哪里来的</button><button data-v="k" aria-pressed="false">哪一类</button></div><div class="seg" id="zoom"><button data-z="1.5" aria-label="放大">＋</button><button data-z=".667" aria-label="缩小">−</button><button data-z="0">全图</button></div></div>
+<div class="legend" id="legend"></div></main>
+<aside><div class="find"><input id="q" placeholder="找想法、人物、地盘，如 马尔萨斯、寿命" autocomplete="off" aria-label="找"><div class="sug" id="sug" hidden></div></div>
+<div class="tabs" id="tabs" role="tablist"><button role="tab" data-t="now" aria-selected="true">此时</button><button role="tab" data-t="all" aria-selected="false">地盘</button><button role="tab" data-t="way" aria-selected="false">走线</button><button role="tab" data-t="one" aria-selected="false">一个</button><button role="tab" data-t="how" aria-selected="false">说明</button></div>
+<div class="body" id="body"></div></aside>
+<div class="time"><button class="play" id="play" aria-label="播放"></button><div class="track" id="track"><canvas></canvas></div></div>
+<script src="assets/ren.js"></script><script src="assets/site.js"></script><script src="assets/d-zhongjia.js"></script><script src="assets/zhongjia.js"></script>
+</body></html>

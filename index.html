@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>人口学疆域图</title>
+<meta name="description" content="一个小人代表一百万人。从公元前一万年的四五百万，到今天的八十三亿，再到 2100 年：全世界的人站成一张地图。">
+<meta property="og:title" content="人口学疆域图"><meta property="og:description" content="一个小人是一百万人。全世界的人站成一张地图，从公元前一万年走到 2100 年。"><meta property="og:image" content="https://wanglu2016.github.io/renkouxue-jiangyu/assets/preview.jpg"><meta property="og:type" content="website">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/site.css"></head>
+<body class="app">
+<main>
+ <canvas class="lay" id="di"></canvas><canvas class="lay" id="ren"></canvas><canvas class="lay hit" id="zi" tabindex="0" aria-label="世界人口地图，一个小人代表一百万人"></canvas>
+ <div class="when"><b id="yy"></b><p id="yp"></p></div>
+ <div class="ctl"><div class="seg" id="mode"><span>站成</span><button data-v="tu" aria-pressed="true">地图</button><button data-v="ta" aria-pressed="false">金字塔</button><button data-v="zhu" aria-pressed="false">柱子</button></div>
+ <div class="seg" id="tint"><span>颜色</span><button data-v="age" aria-pressed="true">年纪</button><button data-v="reg" aria-pressed="false">哪里人</button><button data-v="tfr" aria-pressed="false">生几个</button><button data-v="sex" aria-pressed="false">男女</button></div>
+ <div class="seg" id="zoom"><button data-z="1.5" aria-label="放大">＋</button><button data-z=".667" aria-label="缩小">−</button><button data-z="0">全图</button></div></div>
+ <div class="legend" id="legend"></div><div class="wait" id="wait">八十三亿人正在入场……</div>
+</main>
+<aside><div class="find"><input id="q" placeholder="找一个国家或地区，如 日本、尼日利亚" autocomplete="off" aria-label="找国家"><div class="sug" id="sug" hidden></div></div>
+<div class="tabs" id="tabs" role="tablist"><button role="tab" data-t="now" aria-selected="true">此时</button><button role="tab" data-t="all" aria-selected="false">诸国</button><button role="tab" data-t="one" aria-selected="false">一国</button><button role="tab" data-t="how" aria-selected="false">说明</button></div>
+<div class="body" id="body"></div></aside>
+<div class="time"><button class="play" id="play" aria-label="播放"></button><div class="track" id="track"><canvas></canvas></div></div>
+<script src="assets/ren.js"></script><script src="assets/site.js"></script><script src="assets/d-ditu.js"></script><script src="assets/d-guo.js"></script><script src="assets/d-nianling.js"></script><script src="assets/jiangyu.js"></script>
+</body></html>

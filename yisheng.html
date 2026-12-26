@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一生 · 人口学疆域图</title><meta name="description" content="一千个人同一天出生，一起往前走。谁在几岁离开？换一个国家、换一个年代，再走一遍。">
+<meta property="og:title" content="一生 · 人口学疆域图"><meta property="og:image" content="https://wanglu2016.github.io/renkouxue-jiangyu/assets/preview-yisheng.jpg">
+<link rel="icon" href="assets/icon.svg"><link rel="stylesheet" href="assets/site.css">
+<style>body.app{grid-template-rows:58px minmax(0,1fr) 150px}.time{align-items:stretch;padding:8px 14px 6px}.time .play{align-self:center}.track{height:auto}
+.lane{background:#fff;border:1px solid var(--line);padding:9px 12px 10px;margin:0 0 10px}.lane select{width:100%;height:34px;border:1px solid #9aa1ae;border-radius:3px;background:#fff;padding:0 6px;font-size:15px}.lane .r{display:flex;flex-wrap:wrap;gap:7px 10px;align-items:center;margin-top:7px;font-size:14px}.lane .r input{flex:1;min-width:120px}.lane .r b{font:400 21px/1 var(--man);min-width:2.4em;-webkit-text-stroke:.3px}.lane .seg button{padding:2px 9px;font-size:13px}
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin:2px 0 14px}.pre button{padding:4px 10px;background:#fff;box-shadow:inset 0 0 0 1px #aab0bd;border-radius:3px;font-size:13.5px}.pre button:hover{background:#fdeccb}.pre button[aria-pressed=true]{background:var(--red);color:#fff;box-shadow:none}
+table.cp{width:100%;border-collapse:collapse;font-size:14px;margin:4px 0 12px}table.cp th,table.cp td{padding:5px 4px;border-bottom:1px solid #e1e2de;text-align:right;font-weight:400}table.cp td:first-child,table.cp th:first-child{text-align:left;color:#3c4358}table.cp td b{font:400 19px/1.2 var(--man);-webkit-text-stroke:.3px}
+@media(max-width:860px){.track{height:104px}.app main{height:74svh}.time{padding:5px 8px}}</style></head>
+<body class="app">
+<main><canvas class="lay" id="ren"></canvas><canvas class="lay hit" id="zi" style="cursor:default;touch-action:auto" aria-label="一千个人的一生"></canvas></main>
+<aside><div class="body" id="body"></div></aside>
+<div class="time"><button class="play" id="play" aria-label="播放"></button><div class="track" id="track"><canvas></canvas></div></div>
+<script src="assets/ren.js"></script><script src="assets/site.js"></script><script src="assets/suan.js"></script><script src="assets/d-guo.js"></script><script src="assets/yisheng.js"></script>
+</body></html>

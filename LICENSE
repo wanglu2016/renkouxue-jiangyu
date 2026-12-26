@@ -1,0 +1,14 @@
+代码（assets/ 下的 ren.js、site.js、suan.js、各页脚本、样式，tools/，*.html）：MIT License
+本项目自己写的文字和整理的条目（data/zhongjia/、data/zhongjia.csv、assets/d-zhongjia.js、assets/d-shanhe.js，页面上的说明）：CC BY 4.0，https://creativecommons.org/licenses/by/4.0/deed.zh-hans
+出自联合国《世界人口展望 2024》《国际移民存量 2024》的数据（assets/d-guo.js、d-nianling.js、d-qujian.js、d-qushi.js、g/，data/geguo.csv）：CC BY 3.0 IGO，请注明联合国经社部人口司
+其他第三方内容的许可见 README。
+
+MIT License
+
+Copyright (c) 2026 Wang Lu
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
